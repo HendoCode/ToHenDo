@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.local
+dist/
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+.DS_Store
+*.tsbuildinfo
+
+# Local Claude Code session data
+.claude/
+
+# Test data contains real financial transactions — keep locally only
+test-data/
